@@ -2696,7 +2696,6 @@ gtv.org
 gtv1.org
 gu-chu-sum.org
 guaguass.com
-guancha.org
 guangming.com.my
 guardster.com
 guishan.org
@@ -5029,7 +5028,6 @@ shopee.tw
 shopping.com
 shopping.yahoo.co.jp
 shortconn.im.qcloud.com
-showhaotu.com
 showtime.jp
 showwe.tw
 shuaiapi.com
@@ -5295,7 +5293,6 @@ streema.com
 strikingly.com
 stripchat.cam
 strongvpn.com
-student.tw
 studentsforafreetibet.org
 studybuddhism.com
 stumbleupon.com
@@ -5376,7 +5373,6 @@ tails.net
 taipeisociety.org
 taipeitimes.com
 taisounds.com
-taiwan-sex.com
 taiwanbible.com
 taiwancon.com
 taiwandaily.net
@@ -5442,6 +5438,7 @@ tdm.com.mo
 tdtv.com.tw
 teachparentstech.org
 teamamericany.com
+teamorouter.com
 techbang.com
 techcrunch.com
 technews.tw
@@ -5988,7 +5985,6 @@ uscardforum.com
 uscg.mil
 uscnpm.org
 use.typekit.net
-usefreevpn.com
 usercontent.goog
 usfk.mil
 ushmm.org

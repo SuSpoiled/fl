@@ -1,9 +1,9 @@
 {
   "gfwlist": {
     "name": "gfwlist.gz",
-    "date": "2026-11-28 10:09",
-    "md5": "9f569a3b2f8c60ce9dc52a9d0321f7d1",
-    "count": "6731"
+    "date": "2026-12-01 17:04",
+    "md5": "b6b3b9f82da7977e5afb7100ca000ca2",
+    "count": "6727"
   },
   "chnlist": {
     "name": "chnlist.gz",
@@ -14,10 +14,10 @@
   },
   "chnroute": {
     "name": "chnroute.txt",
-    "date": "2026-11-27 10:23",
-    "md5": "fc84dfdf6c53115df42180cdcd3e9c74",
-    "count": "6917",
-    "count_ip": "357091512",
+    "date": "2026-12-01 17:04",
+    "md5": "f121921498dbb4b12b02bda66f805f49",
+    "count": "6906",
+    "count_ip": "357084600",
     "source": "merged"
   },
   "chnroute6": {
