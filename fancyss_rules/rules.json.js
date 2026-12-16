@@ -1,15 +1,15 @@
 {
   "gfwlist": {
     "name": "gfwlist.conf",
-    "date": "2026-12-12 18:17",
-    "md5": "bd9dc3cdd64bcc0fd67082fecf73ae00",
-    "count": "6733"
+    "date": "2026-12-16 16:59",
+    "md5": "3cabcdb56fa634b3397caea9e771fdee",
+    "count": "6732"
   },
   "gfwlist_txt": {
     "name": "gfwlist.txt",
-    "date": "2026-12-12 18:17",
-    "md5": "c448659e9469f18c9dbab988120b4c31",
-    "count": "6733"
+    "date": "2026-12-16 16:59",
+    "md5": "51d229516cf1ec7529a5ce89fd6fed79",
+    "count": "6732"
   },
   "chnroute_maxmind": {
     "name": "chnroute_maxmind.txt",
@@ -40,10 +40,10 @@
   },
   "chnroute_misakaio": {
     "name": "chnroute_misakaio.txt",
-    "date": "2026-12-15 22:48",
-    "md5": "91ad043f50b56b30dad915841a33c59e",
-    "count": "3859",
-    "count_ip": "282330624",
+    "date": "2026-12-16 16:59",
+    "md5": "709312d79eadb245d5ef2afb7dfbd580",
+    "count": "3850",
+    "count_ip": "282334720",
     "source": "misakaio",
     "url": "https://github.com/misakaio/chnroutes2/blob/master/chnroutes.txt"
   },
