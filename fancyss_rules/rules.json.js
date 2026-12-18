@@ -1,15 +1,15 @@
 {
   "gfwlist": {
     "name": "gfwlist.conf",
-    "date": "2026-12-16 16:59",
-    "md5": "3cabcdb56fa634b3397caea9e771fdee",
-    "count": "6732"
+    "date": "2026-12-19 07:04",
+    "md5": "858a72c34c9e7718591b791d5bc7efd3",
+    "count": "6735"
   },
   "gfwlist_txt": {
     "name": "gfwlist.txt",
-    "date": "2026-12-16 16:59",
-    "md5": "51d229516cf1ec7529a5ce89fd6fed79",
-    "count": "6732"
+    "date": "2026-12-19 07:04",
+    "md5": "4a11c96e8db2bb958c4e66657372bd75",
+    "count": "6735"
   },
   "chnroute_maxmind": {
     "name": "chnroute_maxmind.txt",
@@ -40,10 +40,10 @@
   },
   "chnroute_misakaio": {
     "name": "chnroute_misakaio.txt",
-    "date": "2026-12-18 07:03",
-    "md5": "796c8af91090772d23119c06c18cf789",
-    "count": "3848",
-    "count_ip": "282198784",
+    "date": "2026-12-19 07:04",
+    "md5": "c0b58e3d40046ca3e265a2ea64e230f6",
+    "count": "3850",
+    "count_ip": "282202368",
     "source": "misakaio",
     "url": "https://github.com/misakaio/chnroutes2/blob/master/chnroutes.txt"
   },
@@ -76,15 +76,15 @@
   },
   "cdn_china": {
     "name": "cdn.txt",
-    "date": "2026-12-18 07:03",
-    "md5": "86ffa9a76cd88c35327add63f5fb7094",
-    "count": "108120"
+    "date": "2026-12-19 07:04",
+    "md5": "611d26b81f2aa06b2db5f2922121b828",
+    "count": "108092"
   },
   "chnlist_txt": {
     "name": "chnlist.txt",
-    "date": "2026-12-18 07:03",
-    "md5": "86ffa9a76cd88c35327add63f5fb7094",
-    "count": "108120",
+    "date": "2026-12-19 07:04",
+    "md5": "611d26b81f2aa06b2db5f2922121b828",
+    "count": "108092",
     "note": "same as cdn.txt with different name"
   },
   "apple_china": {
