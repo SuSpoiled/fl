@@ -1,15 +1,15 @@
 {
   "gfwlist": {
     "name": "gfwlist.conf",
-    "date": "2026-12-27 07:00",
-    "md5": "902f39a7c21ec94f986ada56b8256499",
-    "count": "6767"
+    "date": "2026-12-31 08:39",
+    "md5": "d463e6460928b4259b617f6bb19fd90d",
+    "count": "6766"
   },
   "gfwlist_txt": {
     "name": "gfwlist.txt",
-    "date": "2026-12-27 07:00",
-    "md5": "4bbd398fac617f4d5f14726a9365c0e6",
-    "count": "6767"
+    "date": "2026-12-31 08:39",
+    "md5": "9ca4fb740e7cc7e30442b83d9deb02b5",
+    "count": "6766"
   },
   "chnroute_maxmind": {
     "name": "chnroute_maxmind.txt",
